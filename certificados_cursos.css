@@ -1,0 +1,325 @@
+@media screen and (max-width: 375px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        list-style: none;
+        text-decoration: none;
+        font-family: arial;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+
+        width: 100%;
+        min-height: 150vh;
+        background-color: #051675;
+    }
+
+    /* Header */
+    #header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+
+        width: 100%;
+        height: 70px;
+        background-color: #051675;
+        border-bottom: 1px solid #051eaa;
+        padding: 8px;
+    }
+    #header > h2 {
+        color: #fff;
+    }
+    #header > .btn-back > button {
+        border: 1px solid #051eaa;
+        padding: 16px;
+        border-radius: 8px;
+        background-color: #061a8a;
+        color: #fff;
+        font-size: 14px;
+    }
+    #header > .container-btn-login > button {
+        padding: 16px;
+        border-radius: 8px;
+        background-color: #061a8a;
+        border: 1px solid #051eaa;
+        color: #fff;
+        width: 80px;
+        font-size: 14px;
+    }
+
+    /* MAIN */
+    main {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+
+
+        width: 100%;
+        height: 100vh;
+        padding: 32px 8px 0 8px;
+    }
+    main > p {
+        text-align: center;
+        color: #fff;
+        font-size: 16px;
+    }
+
+    /* Verificador de certificado */
+    main > .container-verificador {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+
+        width: 100%;
+        padding: 32px 0 8px 0;
+    }
+    main > .container-verificador > form {
+        width: 100%;
+    }
+    main > .container-verificador > form > .container-input-verificador {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+    }
+    main > .container-verificador > form > .container-input-verificador > .box-input-verificador {
+        width: 90%;
+        height: 80px;
+        margin-bottom: 15px;
+    }
+    main > .container-verificador > form > .container-input-verificador > .box-input-verificador > input {
+        padding: 16px;
+        width: 100%;
+        border-radius: 8px;
+        border: 1px solid #1d3be6;
+        background-color: #041052;
+        color: #fff;
+        caret-color: #fff;
+        margin-bottom: 8px;
+        font-size: 16px;
+    }
+    main > .container-verificador > form > .container-input-verificador > .box-input-verificador > input::placeholder {
+        font-size: 16px;
+        color: #aaa;
+    }
+    main > .container-verificador > form > .container-input-verificador > .box-input-verificador > input:focus {
+        outline: none;
+        border-color: #010b41;
+        box-shadow: 0 0 8px #0026ff;
+    }
+    main > .container-verificador > form > .container-input-verificador > .box-input-verificador > span {
+        display: none;
+        margin-left: 8px;
+        color: red;
+        font-size: 12px;
+    }
+    /* Btn de verificador */
+    main > .container-verificador > form > .container-btn-verificador {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-end;
+
+        width: 100%;
+        height: 120px;
+        padding: 0px 18px 16px 0;
+        border-bottom: 1px solid #1d3be6;
+    }
+    main > .container-verificador > form > .container-btn-verificador > button {
+        padding: 16px;
+        border-radius: 8px;
+        background-color: #0d25ac;
+        border: none;
+        color: #fff;
+        width: 80px;
+        font-size: 16px;
+        width: 150px;
+        box-shadow: 0 0 8px .5px #051da1;
+        margin-bottom: 20px;
+        cursor: pointer;
+    }
+    /* Link de reenvio */
+    main > .container-verificador > form > .container-btn-verificador > .container-opcao-envio {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+
+        margin: 20px 0 0 0;
+        width: 100%;
+    }
+    main > .container-verificador > form > .container-btn-verificador > .container-opcao-envio > a {
+        text-decoration: underline;
+        color: #9a9aff;
+        font-size: 14px;
+    }
+
+
+    /* Area de certificados */
+    main > .section-cerificados {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+
+        width: 100%;
+        height: 60vh;
+    }
+
+    /* Subtitle */
+    main > .section-cerificados > .container-subtitle {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+
+        width: 100%;
+        padding-left: 20px;
+    }
+    main > .section-cerificados > .container-subtitle > h2 {
+        color: #fff;
+        font-weight: 100;
+    }
+
+    /* Img de certificado */
+    main > .section-cerificados > .container-certificado {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        border: 1px solid #051eaa;
+        padding: 16px;
+        width: 300px;
+        height: 200px;
+        border-radius: 8px;
+        background-color: #051eaa;
+    }
+    main > .section-cerificados > .container-certificado > p {
+        color: #ccc;
+        font-size: 14px;
+    }
+
+    /* Btn de certificado */
+    main > .section-cerificados .container-btn-download-certificado {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        height: 70px;
+    }
+    main > .section-cerificados .container-btn-download-certificado > button {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+
+        padding: 8px;
+        width: 200px;
+        height: 60px;
+        color: #fff;
+        border: .1px solid #aaa;
+        background-color: #0d25ac;
+        border-radius: 8pc;
+        font-size: 16px;
+        border-radius: 8px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    /* Processamento */
+    .container-processing {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        background-color: #051675;
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+    }
+    .container-processing > p {
+        text-align: center;
+        color: #fff;
+        font-size: 26px;
+        font-weight: bolder;
+    }
+    .container-processing > .processamento {
+        border: 15px solid #fff;
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        border-top: 15px dotted #051675;   /*#1d3be6 */
+        animation: processando 1s linear infinite;
+    }
+    @keyframes processando {
+        0% {
+            transform: rotate(360px);
+        }
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+    /* Area de aviso de certificado */
+    .drop-shadow {
+        display: none;
+        flex-direction: column;
+        justify-content: start;
+        align-items: center;
+
+        width: 100%;
+        height: 100vh;
+        position: fixed;
+        inset: 0;
+        padding-top: 90px;
+        background-color: rgba(0, 0, 0, 0.568);
+    }
+    .drop-shadow > .container-aviso-certificado {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        background-color: #fff;
+        width: 70%;
+        height: 100px;
+        margin-top: -50px;
+        border-radius: 8px;
+        box-shadow: 0 0 12px .5px red;
+        transition: all .6s;
+        animation: aviso_certificado .3s linear;
+    }
+    @keyframes aviso_certificado {
+        from {
+            transform: translateY(-100px);
+        }
+        to {
+            transform: translateY(0px);
+        }
+        
+    }
+    .drop-shadow > .container-aviso-certificado > p {
+        color: red;
+        font-weight: bolder;
+        font-size: 18px;
+    }
+
+
+}

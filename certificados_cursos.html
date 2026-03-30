@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificados-cursos-luzi-tech</title>
+    <link rel="stylesheet" href="./assets/style/certificados_cursos.css">
+    <meta name="description" content="Site de cursos online">
+</head>
+<body>
+    <header id="header">
+        <a href="./index.html" class="btn-back">
+            <button>Voltar</button>
+        </a>
+        <h2>Certificado</h2>
+        <div class="container-btn-login">
+            <button id="btn_inscricao">Entrar</button>
+        </div>
+    </header>
+
+    <main>
+        <p>
+            Aqui você recebera o seu certificado depois da conclusão do curso. Insere o seu e-mail e o nome do curso que você concluio para verificar-mos se realmente o curso foi concluido. Após a verificação o seu certificado será exibido abaixo.
+        </p>
+
+        <!-- Verificador de certificado -->
+        <div class="container-verificador">
+
+            <form action="#">
+                <!-- Inputs de verificador -->
+                <div class="container-input-verificador">
+                    <div class="box-input-verificador">
+                        <input type="email" name="#" id="valueEmail" placeholder="Insere o seu e-mail" required>
+                        <span id="erroEmail">Erro</span>
+                    </div>
+                </div>
+                <div class="container-input-verificador">
+                    <div class="box-input-verificador">
+                        <input type="text" name="#" id="valueNomeCurso" placeholder="Nome do curso" maxlength="50"><br>
+                        <span id="erroNomeCurso">Erro</span>
+                    </div>
+                </div>
+                <!-- Btn de vertificador de certificado -->
+                <div class="container-btn-verificador">
+                    <button type="submit">Verificar</button>
+                    <div class="container-opcao-envio">
+                        <a href="./certificado_link_email_password.html">
+                            Se o certificado não foi exibido abaixo clique aqui
+                        </a>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <!-- Area de certificado -->
+        <section class="section-cerificados">
+
+            <div class="container-subtitle">
+                <h2>Certificado</h2>
+            </div>
+
+             <!-- Img de certificado -->
+            <div class="container-certificado">
+                <p>Nenhum certificado disponível</p>
+            </div>
+
+            <!-- BTN de Certificado -->
+            <div class="container-btn-download-certificado">
+                <button  onclick="aviso_certificado()">
+                    <img src="./assets/icons/cloud-arrow-down-solid-full.svg" alt="Botao de download" style="width: 30px;">
+                    Baixar certificado
+                </button>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Area de processamento -->
+    <div class="container-processing">
+        <div class="processamento"></div>
+        <p>Aguarde...</p>
+    </div>
+
+    <!-- Aviso de certificado -->
+    <div class="drop-shadow">
+        <div class="container-aviso-certificado">
+            <p>Certificado indisponível</p>
+        </div>
+    </div>
+
+    <script src="/a_Projeto Mobile/assets/script/processamento.js" defer></script>
+    <script src="/a_Projeto Mobile/assets/script/verificação_inputs_certificados.js" defer></script>
+</body>
+</html>

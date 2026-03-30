@@ -1,0 +1,277 @@
+@media screen and (max-width: 375px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        list-style: none;
+        text-decoration: none;
+        font-family: arial;
+    }
+
+    /* CORPO */
+    main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        height: auto;
+        background-color: #051675;
+    }
+    .container-descriptions {
+        width: 100%;
+        height: 432px;
+        padding-top: 30px;
+        margin-bottom: 215px;
+        background-color: #0b28c9;
+        border-radius: 0 0 50px 50px;
+        
+    }
+    .container-descriptions > .informations {
+        text-align: center;
+        padding: 32px;
+        font-size: 18px;
+        color: #fff;
+        
+    }
+    .container-descriptions > .container-btn-sobre {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        height: 120px;
+        padding-bottom: 40px;
+    }
+
+    /* BTN SOBRE NÓS */
+    .container-descriptions > .container-btn-sobre > button {
+        border: 1px solid #ccc;
+        padding: 16px;
+        border-radius: 16pc;
+        width: 150px;
+        background-color: #061a80;
+        color: #fff;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    /* BTN FOR DOWN */
+    .container-descriptions > .container-boxBtn-down {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        height: 80px;
+    }
+    .container-descriptions > .container-boxBtn-down > button {
+        padding: 16px;
+        border-radius: 50%;
+        background-color: #06135e;
+        border: none;
+        width: 80px;
+        height: 80px;
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        animation: btn-down 1s linear infinite alternate;
+    }
+    @keyframes btn-down {
+        0% {
+            transform: translateY(12px);
+            transition: 1s;
+        }
+        
+    }
+
+    /* Area de campo de pesquisa */
+    .container-input-search {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        height: 110px;
+        margin: 20px 0 30px 0;
+        padding: 16px 16px 0 16px;
+        border-top: 1px solid #1230db;
+    }
+    .container-input-search > .box-input-search {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        background-color: #1d3be6;
+        border-radius: 8px;
+    }
+    .container-input-search > .box-input-search > input {
+        padding: 16px 8px 16px 16px;
+        width: 100%;
+        border-radius: 8px;
+        border: 1px solid #1d3be6;
+        background-color: #fff;
+        caret-color: #000;
+        color: #000;
+        font-size: 16px;
+    }
+    .container-input-search > .box-input-search > input:focus {
+        outline: none;
+    }
+    .container-input-search > .box-input-search > input::placeholder {
+        font-size: 15px;
+    }
+    .container-input-search > .box-input-search > button {
+        padding: 0px 8px 0 8px;
+        border-radius: 8px;
+        background-color: #1d3be6;
+        border: none;
+        color: #fff;
+        font-size: 16px;
+        width: 100px;
+        font-weight: bold;
+    }
+
+    /* Cursos */
+    #section-cursos {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: center;
+
+        width: 100%;
+        height: auto;
+        padding: 32px;
+    }
+
+    /* Titulo - CURSOS */
+    #section-cursos > .container-title {
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: start;
+
+        width: 100%;
+        height: 60px;
+        margin-top: -50px;
+    }
+    #section-cursos > .container-title > h2 {
+        color: #fff;
+        font-size: 36px;
+    }
+
+    #section-cursos > .box-cursos { 
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        overflow: hidden;
+        margin-bottom: 80px;
+        background-color: #000;
+    }
+    #section-cursos > .box-cursos > .containerImgCursos {
+        width: 100%;
+    }
+
+    /* DETALHES DOS CURSOS */
+    #section-cursos > .box-cursos > .footer-cursos {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        border-top: none;
+        padding: 16px 8px 4px 8px;
+        background-color: #1230db;
+        margin-top: -5px;
+    }
+    #section-cursos > .box-cursos > .footer-cursos > p {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        text-align: center;
+    }
+
+    /* BTN DE inscrição */
+    #section-cursos > .box-cursos > .footer-cursos > .container-btn-curso {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        height: 110px;
+        padding-top: 20px;
+    }
+    #section-cursos > .box-cursos > .footer-cursos > .container-btn-curso > button {
+        width: 125px;
+        padding: 16px;
+        background-color: #010b41;
+        border: none;
+        border-radius: 8pc;
+        color: #fff;
+        font-size: 16px;
+    }
+
+    /* FOOTER */
+    
+    footer {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        border-top: 1px solid #1230db;
+        width: 100%;
+        height: 50px;
+        background-color: #051675;
+    }
+    footer > p {
+        text-align: center;
+        color: #bbb;
+        font-size: 14px;
+    }
+
+    /* Processamento */
+    .container-processing {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        background-color: #051675;
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+    }
+    .container-processing > p {
+        text-align: center;
+        color: #fff;
+        font-size: 26px;
+        font-weight: bolder;
+    }
+    .container-processing > .processamento {
+        border: 15px solid #fff;
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        border-top: 15px dotted #051675;   /*#1d3be6 */
+        animation: processando 1s linear infinite;
+    }
+    @keyframes processando {
+        0% {
+            transform: rotate(360px);
+        }
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+}
